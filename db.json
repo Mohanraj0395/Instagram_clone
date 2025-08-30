@@ -1,0 +1,101 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "profilePic": "https://randomuser.me/api/portraits/men/1.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+      "caption": "Beautiful sunset vibes 🌅",
+      "likes": "120 likes"
+    },
+    {
+      "id": "2",
+      "username": "emma_w",
+      "profilePic": "https://randomuser.me/api/portraits/women/2.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+      "caption": "Nature walk 🏞️",
+      "likes": "98 likes"
+    },
+    {
+      "id": "3",
+      "username": "drug_holic",
+      "profilePic": "https://randomuser.me/api/portraits/men/3.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "caption": "Ocean life 🌊",
+      "likes": "150 likes"
+    },
+    {
+      "id": "4",
+      "username": "sara_k",
+      "profilePic": "https://randomuser.me/api/portraits/women/4.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1519681393784-d120267933ba",
+      "caption": "Cozy morning ☕",
+      "likes": "89 likes"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "cggj",
+    "profilePic": "\\src\\assets\\story3.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "101",
+      "username": "john_doe",
+      "profilePic": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    {
+      "id": "102",
+      "username": "emma_w",
+      "profilePic": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    {
+      "id": "103",
+      "username": "drug_holic",
+      "profilePic": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    {
+      "id": "104",
+      "username": "sara_k",
+      "profilePic": "https://randomuser.me/api/portraits/women/4.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "profilePic": "https://randomuser.me/api/portraits/men/1.jpg",
+      "imageUrl": "story1.png"
+    },
+    {
+      "id": "2",
+      "username": "emma_w",
+      "profilePic": "https://randomuser.me/api/portraits/women/2.jpg",
+      "imageUrl": "story2.png"
+    },
+    {
+      "id": "3",
+      "username": "drug_holic",
+      "profilePic": "https://randomuser.me/api/portraits/men/3.jpg",
+      "imageUrl": "story3.jpg"
+    },
+    {
+      "id": "4",
+      "username": "sara_k",
+      "profilePic": "https://randomuser.me/api/portraits/women/4.jpg",
+      "imageUrl": "story1.png"
+    }
+  ],
+  "followers": [
+    {
+      "id": "2",
+      "username": "emma_w",
+      "profilePic": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    {
+      "id": "3",
+      "username": "drug_holic",
+      "profilePic": "https://randomuser.me/api/portraits/men/3.jpg"
+    }
+  ]
+}
